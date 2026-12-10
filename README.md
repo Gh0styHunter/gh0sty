@@ -100,8 +100,8 @@ gh0sty config --show
 
 ## 📂 Documentação
 
-* Consulte [docs/usage.md](file:///c:/Users/Jackson%20F%20Bertoldo/Desktop/Projetos-Sec/gh0sty/docs/usage.md) para cobertura completa de comandos e flags da CLI.
-* Consulte [docs/architecture.md](file:///c:/Users/Jackson%20F%20Bertoldo/Desktop/Projetos-Sec/gh0sty/docs/architecture.md) para esquemas arquiteturais principais.
+* Consulte a seção [Início Rápido](#-início-rápido) para cobertura completa de comandos e flags da CLI.
+* Consulte a seção [Visão Geral da Arquitetura](#️-visão-geral-da-arquitetura) para esquemas arquiteturais principais e [CONTRIBUTING.md](CONTRIBUTING.md) para diretrizes de desenvolvimento.
 
 ---
 
